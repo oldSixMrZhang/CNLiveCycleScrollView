@@ -1,0 +1,26 @@
+PODS:
+  - CNLiveCycleScrollView (0.0.5):
+    - SDWebImage
+  - SDWebImage (5.0.0-beta3):
+    - SDWebImage/Core (= 5.0.0-beta3)
+  - SDWebImage/Core (5.0.0-beta3)
+
+DEPENDENCIES:
+  - CNLiveCycleScrollView (from `../`)
+  - SDWebImage (~> 5.0.0-beta3)
+
+SPEC REPOS:
+  https://github.com/cocoapods/specs.git:
+    - SDWebImage
+
+EXTERNAL SOURCES:
+  CNLiveCycleScrollView:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  CNLiveCycleScrollView: 953e67af6f92ca6ee27d1f1836eec99fef55e80a
+  SDWebImage: e52654ceef9fdc19f4c612d64a5b6d3f05dd81a4
+
+PODFILE CHECKSUM: 0d0f5c9b97d5aa948d85dcf21b716e764eaabc1d
+
+COCOAPODS: 1.5.3

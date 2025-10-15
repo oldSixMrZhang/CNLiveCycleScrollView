@@ -1,0 +1,1392 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01356E21CF66CEFE1DDE202BC8B6B6E9 /* SDMemoryCache.h in Headers */ = {isa = PBXBuildFile; fileRef = 9EFCEBCC8648D07CB6FBD4CB58D45603 /* SDMemoryCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0A0E57055C28BA2F642C3D1BF9577D6D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7676F042BCE9C7D465CE13B3EBA6E50B /* Foundation.framework */; };
+		0B563E05BA511D46BF0E6A9B8BC09B2A /* SDImageFrame.m in Sources */ = {isa = PBXBuildFile; fileRef = 5260B1E46F69E02F24D7A81CCC95C1C7 /* SDImageFrame.m */; };
+		0B6C223CA74551BB5F0E9182D1043579 /* SDWebImageCacheKeyFilter.h in Headers */ = {isa = PBXBuildFile; fileRef = 8B0473971F150B2404D33FEC501AAE6C /* SDWebImageCacheKeyFilter.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0BB29E3FFC5A970607BE930816D9B01E /* UIImageView+HighlightedWebCache.m in Sources */ = {isa = PBXBuildFile; fileRef = ADE4690003AD1D63BBBED1F4FEDA954A /* UIImageView+HighlightedWebCache.m */; };
+		0EAC7D723312416C1D039ADF4FC0F4A1 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7676F042BCE9C7D465CE13B3EBA6E50B /* Foundation.framework */; };
+		0FC244C0CDD073B02BA3B7C26D42FEBA /* SDImageLoader.h in Headers */ = {isa = PBXBuildFile; fileRef = B8A2774AE23EF5A3ED5EF1838485E0EC /* SDImageLoader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		16F2D0369893F43A6CAF87AFCBCF28B1 /* UIView+WebCache.m in Sources */ = {isa = PBXBuildFile; fileRef = 0ED8DA2C210AEE66F8556431112BE726 /* UIView+WebCache.m */; };
+		1A3D968DDC2BB94F141E3586603FD5D4 /* SDAnimatedImageRep.m in Sources */ = {isa = PBXBuildFile; fileRef = 2643EA13C21A336C1B4E8CF30834ADAE /* SDAnimatedImageRep.m */; };
+		1FE43BEEE2B0C854777C87B72DC05834 /* SDImageGIFCoder.h in Headers */ = {isa = PBXBuildFile; fileRef = C6104400D25F7B28C7C5731D28814245 /* SDImageGIFCoder.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		244CFBA19128D924B0BD8FC3336836AA /* SDAnimatedImageView.h in Headers */ = {isa = PBXBuildFile; fileRef = C57B518577D684D8549A86981C25438C /* SDAnimatedImageView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		25844C3E183AE246A7752AB6BBD7DE3E /* SDWebImageManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 9B3DEA4142F14DD865EB10B0DEC6E309 /* SDWebImageManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2610D07B88A2E415EDA95F8EC7078814 /* UIImage+MultiFormat.h in Headers */ = {isa = PBXBuildFile; fileRef = FE017A70264BFCC4674915BF483C1993 /* UIImage+MultiFormat.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		29350D42D59927308956E83D0B1B2D7C /* UIView+WebCache.h in Headers */ = {isa = PBXBuildFile; fileRef = 0E4969A8C1BC8603CCF7D9118CC2C092 /* UIView+WebCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		29F1BEE78EDD1B8060339601F266FB15 /* SDAnimatedImageView+WebCache.h in Headers */ = {isa = PBXBuildFile; fileRef = EDCF6F309F40C661E8A03E978567BD9D /* SDAnimatedImageView+WebCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2AED5ADA4858ECC1CEFC4C532DE500E7 /* SDWebImageCacheKeyFilter.m in Sources */ = {isa = PBXBuildFile; fileRef = 17E53C33268306BEA1C25DB7F38D13C6 /* SDWebImageCacheKeyFilter.m */; };
+		2B70F40731977A2FE9DCA38978F30F3A /* SDImageGIFCoder.m in Sources */ = {isa = PBXBuildFile; fileRef = D6C32CCD1371AB87AAFC12781ACAAAF1 /* SDImageGIFCoder.m */; };
+		2BCDA46C830FEB0E9DA6513868FEFDD5 /* SDAnimatedImage.m in Sources */ = {isa = PBXBuildFile; fileRef = 8BE94B262A772DAE653A665B7CD9107B /* SDAnimatedImage.m */; };
+		2D524FA9F7909CCE8F1E2B367D195981 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7676F042BCE9C7D465CE13B3EBA6E50B /* Foundation.framework */; };
+		325F171E9F692EF8F2A26761F436CBF9 /* SDWebImagePrefetcher.m in Sources */ = {isa = PBXBuildFile; fileRef = E6DB719BE1EF9065F3DEA4DB6BB1C1A5 /* SDWebImagePrefetcher.m */; };
+		3BA2246E64BDDC1D4604D0E3A3FE6FCC /* UIImage+Metadata.m in Sources */ = {isa = PBXBuildFile; fileRef = A7001B7E65B741FFAF1A73F4D03133D8 /* UIImage+Metadata.m */; };
+		3BDD44957A93B368498CB37AE77F4BA7 /* SDImageTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 8BB6428C6EE0717C1C34AFB637F33CF7 /* SDImageTransformer.m */; };
+		3C940D6482BE0036AB76679103726F71 /* SDWebImageCacheSerializer.h in Headers */ = {isa = PBXBuildFile; fileRef = 2D780E5FF1A755384EC433AE8E7F4AF3 /* SDWebImageCacheSerializer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3DB3B0C5C8497727C8719724BDA06832 /* CNLiveCycleScrollView-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 2058C0CBF7575EEC626BADE48F4B086B /* CNLiveCycleScrollView-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3F41654F9D5C1CCC87EA1B56ACEFD000 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B63590E16145F63544C520C0F6F53EEE /* UIKit.framework */; };
+		3F635DB3BB92D0EAAAABBC93CE52C4F9 /* SDWebImageManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 79416D684AE09E145DAC9B276F8CE2B5 /* SDWebImageManager.m */; };
+		40BF28DFE221D2E907288C8A8EC79549 /* ImageIO.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BB16FBB0E7F07D87ABA06523F282EDEC /* ImageIO.framework */; };
+		418EE98C8261DF4D28A907925AA9E8BE /* SDImageCoderHelper.m in Sources */ = {isa = PBXBuildFile; fileRef = F9FDBDF7E7EA312B7B94DA69FCD47561 /* SDImageCoderHelper.m */; };
+		42F360FCB142210491BE494EBA7FD277 /* SDImageCacheDefine.h in Headers */ = {isa = PBXBuildFile; fileRef = 9B2F5BC8469ED69E548C7051FA31A815 /* SDImageCacheDefine.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		43773EFE76354129512905DD4C893BB6 /* SDImageLoader.m in Sources */ = {isa = PBXBuildFile; fileRef = C94D92661DF1376B4FFF63FE21AD0E13 /* SDImageLoader.m */; };
+		4538E284C1F66D0CAE3AAF8F91D3AF96 /* SDWebImage.h in Headers */ = {isa = PBXBuildFile; fileRef = 2BDD28DE4B5A3CDD8490B711D49329B7 /* SDWebImage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		45BCA7AB111EBC6250470F28CD14F37F /* CNLiveCycleScrollView.h in Headers */ = {isa = PBXBuildFile; fileRef = B6348D483820FB0855EE08A6A54598C7 /* CNLiveCycleScrollView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		48ADEFBEF331A6E99C5791639B10E457 /* SDImageCodersManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 1893F6137C263325E8FFE7209A152136 /* SDImageCodersManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4E2BF91ADA3D6CB8098796C8CB765585 /* SDWebImageCompat.h in Headers */ = {isa = PBXBuildFile; fileRef = D86E222265E6B6844345F809BECCE92A /* SDWebImageCompat.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4F0EEB17C4AC3B811A7DD640F75B50AE /* UIImage+Transform.m in Sources */ = {isa = PBXBuildFile; fileRef = FEF6226B920BDAC07318BC38F0F552D7 /* UIImage+Transform.m */; };
+		4F4B7917315A7214762A95A0DE8567EB /* NSImage+Compatibility.h in Headers */ = {isa = PBXBuildFile; fileRef = 95D4B64F214EF26F6F3615CA5AD6F2BA /* NSImage+Compatibility.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		51484D13A1C4C5D5150A654ECC2445AB /* UIButton+WebCache.h in Headers */ = {isa = PBXBuildFile; fileRef = C9DDED56BBF21C09BCDF11FCBCE4EF3B /* UIButton+WebCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		51AB0EF96E89945F750B61B227DA1B03 /* SDWebImageDownloaderOperation.h in Headers */ = {isa = PBXBuildFile; fileRef = A3265BFE5BA441A33AAE2BEE9A038B82 /* SDWebImageDownloaderOperation.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		51CA771BB246FB1B7E35074FEF8A0B9A /* SDImageCacheConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = 831066CE15410863313A4EFD1246AD82 /* SDImageCacheConfig.m */; };
+		53B10F4578B35093679F10728319EEDF /* CNLiveCycleScrollViewFlowLayout.h in Headers */ = {isa = PBXBuildFile; fileRef = 59A6A23B551C7268B7454CB4FE26D396 /* CNLiveCycleScrollViewFlowLayout.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5842791148D03643F66928DE98AC6529 /* SDWebImageCacheSerializer.m in Sources */ = {isa = PBXBuildFile; fileRef = D5896F84C316CA501D4019AEF2FD684E /* SDWebImageCacheSerializer.m */; };
+		5875732D1BD00931B7C846EE648E01EC /* SDWebImageDownloaderRequestModifier.m in Sources */ = {isa = PBXBuildFile; fileRef = 3C3D8252BFC00F8AB140C3AFEDF4E753 /* SDWebImageDownloaderRequestModifier.m */; };
+		5887C265C503402C117879A33BDC1233 /* UIView+WebCacheOperation.h in Headers */ = {isa = PBXBuildFile; fileRef = C2AA8335956D5811EDE9C97F3824E006 /* UIView+WebCacheOperation.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5A606A0C12FCF417FE83309EDE4A0BAF /* SDAnimatedImageRep.h in Headers */ = {isa = PBXBuildFile; fileRef = 4CA11F09DEA1DC76AE937EF6F23904AD /* SDAnimatedImageRep.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5DC2C331BA7F60EDC75302BFC15576D9 /* SDImageIOCoder.m in Sources */ = {isa = PBXBuildFile; fileRef = F57DDC1D4A846B870B969A1A549C1E23 /* SDImageIOCoder.m */; };
+		5E3D2CC20F57B00F10B5BFA75A133171 /* SDWebImageDownloaderRequestModifier.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BE29F2D7265FF738E35EB2715ABF792 /* SDWebImageDownloaderRequestModifier.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5EDD4F345405225314B72A3E384579AA /* UIImage+ForceDecode.m in Sources */ = {isa = PBXBuildFile; fileRef = C35AACE588C6EE672358A10ED41DED9D /* UIImage+ForceDecode.m */; };
+		61E722FF4842839DEA920CD9C729400B /* SDDiskCache.m in Sources */ = {isa = PBXBuildFile; fileRef = B739458937D5D694897D68BB64E83288 /* SDDiskCache.m */; };
+		64A299785A8C0DBFED3CA0FB2AF81F08 /* UIImageView+WebCache.m in Sources */ = {isa = PBXBuildFile; fileRef = 5E62F1A2A185F64A5595D411199AE25E /* UIImageView+WebCache.m */; };
+		69659DB585E97CAF95137AC015B5BC61 /* Pods-CNLiveCycleScrollView_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = BFCD82B06177F1A2A55C740371DD5E14 /* Pods-CNLiveCycleScrollView_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		706151BDFB7F85328E55DB568FB41B64 /* SDMemoryCache.m in Sources */ = {isa = PBXBuildFile; fileRef = F645625BA5D3DE1EAA87D55A7906C983 /* SDMemoryCache.m */; };
+		706BFCC221EB5B10342F2B750B5610C8 /* SDImageCacheConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = CC285E8ECEFD80C7F1C862167CD0061E /* SDImageCacheConfig.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7149F68B3DAE1F4A0113F871AE7D5701 /* UIImage+GIF.h in Headers */ = {isa = PBXBuildFile; fileRef = 071791CA5B1948946A8E7AD94EA92198 /* UIImage+GIF.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		71A49BFD8D872D15D9819A4F1C61888C /* SDWebImageTransition.m in Sources */ = {isa = PBXBuildFile; fileRef = 2D420BBD709B8AB304CB25F73A7480A8 /* SDWebImageTransition.m */; };
+		73A8B84EF87F5E6E782D2EB160DF0CD9 /* SDWebImagePrefetcher.h in Headers */ = {isa = PBXBuildFile; fileRef = 771D815F46C2B23467B2D4FBD77D3A68 /* SDWebImagePrefetcher.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7531A5ED56FB3FFE25FF8D52BCC517B0 /* NSData+ImageContentType.h in Headers */ = {isa = PBXBuildFile; fileRef = A54CFCD082B9C0E2D9BC32227C69C6AC /* NSData+ImageContentType.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		766D7BB5AC7D8A33975BCF6646729E45 /* UIImageView+HighlightedWebCache.h in Headers */ = {isa = PBXBuildFile; fileRef = 023FBAAF773FC113824352D0171F0A1C /* UIImageView+HighlightedWebCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		77F025E1AD507660465CA2D856CBD144 /* CNLiveCycleScrollViewCell.h in Headers */ = {isa = PBXBuildFile; fileRef = 26FC5812E7B5AC16E0FAA725CFD73E25 /* CNLiveCycleScrollViewCell.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		77FCCF011F8F76F355E437A77307796D /* CNLiveCycleScrollViewFlowLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = 3D3194F00E7FD2CA417FFA6E47253428 /* CNLiveCycleScrollViewFlowLayout.m */; };
+		78FFB5CF8BA065D8C4F14BDDF98CC952 /* SDAnimatedImage.h in Headers */ = {isa = PBXBuildFile; fileRef = 68E78F59DDAB448491B4F734AC77495C /* SDAnimatedImage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7D0F4BDA8547173318AE3249166BFB94 /* SDWebImageDefine.h in Headers */ = {isa = PBXBuildFile; fileRef = 0ED08441A76441E722AC812609F8925B /* SDWebImageDefine.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7D4BFA5FA918DC2495650C1BA922BA53 /* SDImageCoder.m in Sources */ = {isa = PBXBuildFile; fileRef = 47C327AA3AEF67F672B2AFAC891C0D90 /* SDImageCoder.m */; };
+		8021F715F9888880D9A61EDC1DD384A6 /* SDImageCacheDefine.m in Sources */ = {isa = PBXBuildFile; fileRef = 25D4FCF223003B3E4CF02F918694B22F /* SDImageCacheDefine.m */; };
+		874010AE45B61EF0D3FBD75F1F143FC0 /* NSImage+Compatibility.m in Sources */ = {isa = PBXBuildFile; fileRef = 81A57602A313881C335A0794FD04A7AC /* NSImage+Compatibility.m */; };
+		8873A5D63D2FFB5003FBF65F196075B3 /* SDImageTransformer.h in Headers */ = {isa = PBXBuildFile; fileRef = 1E935132326601BF1599C0F814EC6675 /* SDImageTransformer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8EFA8C319C0948D84B4548E86C2BD005 /* SDWebImageDownloaderConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C8284567840BDB171FE4BD18227137D /* SDWebImageDownloaderConfig.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8F83C3C2BF482EAAA1D2202670C3C0EE /* SDWebImageIndicator.m in Sources */ = {isa = PBXBuildFile; fileRef = 12B241A0B11203F2F79589BA477ED4DE /* SDWebImageIndicator.m */; };
+		8F91032E226C3CE60FF6FC3806B71004 /* SDDiskCache.h in Headers */ = {isa = PBXBuildFile; fileRef = CAAE7C97B5B5CF120D3D7232AA6FFDDC /* SDDiskCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9263990EFA2D4A3470CF425487F4FEBE /* SDWebImageIndicator.h in Headers */ = {isa = PBXBuildFile; fileRef = BE06AADAB925E91A9F8B5B030862F7A5 /* SDWebImageIndicator.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9A0E4FE501B52739742BF5D0A23727D0 /* UIImage+Metadata.h in Headers */ = {isa = PBXBuildFile; fileRef = 1C7A2591D7B260E5BF9A84976DB5F6BD /* UIImage+Metadata.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9DAFC1ACE0F02D822607BE22FD3DA4AD /* SDImageCachesManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 5348F20CF9783CEE44BF25538651581B /* SDImageCachesManager.m */; };
+		A404D3FD7C9DC920FCE53F15FE0411DD /* CNLiveCycleScrollViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 6AE198536664CC3B00AE4C279F003D0E /* CNLiveCycleScrollViewCell.m */; };
+		A4C65FD650FAE30F58D9A75C4B2BCADD /* SDImageAPNGCoder.h in Headers */ = {isa = PBXBuildFile; fileRef = 28ACBB6619EAD2D83FA8D615CDFB4FCA /* SDImageAPNGCoder.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A95DF0084B30DC1D800748B31DCB62C5 /* SDWebImageDefine.m in Sources */ = {isa = PBXBuildFile; fileRef = 344C52E65963151882C2118B6D33102D /* SDWebImageDefine.m */; };
+		AB1DDE731363E2B89B24CD69694F7562 /* SDWebImageCompat.m in Sources */ = {isa = PBXBuildFile; fileRef = 398DB80F0AB09436E27A6BE8318AA02B /* SDWebImageCompat.m */; };
+		ACE4FA4A16C55986AAF05828123E69D6 /* Pods-CNLiveCycleScrollView_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 8F9FC57828643DE3282A5A3F71239921 /* Pods-CNLiveCycleScrollView_Example-dummy.m */; };
+		AFD94F9C97E28A693EE5372FE86C16A3 /* SDImageFrame.h in Headers */ = {isa = PBXBuildFile; fileRef = 8A172CFEEC59514C62865122ACBD5D45 /* SDImageFrame.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B342FEAC11F0C904D5AA5F0E5F403109 /* SDWebImageOperation.h in Headers */ = {isa = PBXBuildFile; fileRef = 74F56758F04C5FDA04AFE770857EDB96 /* SDWebImageOperation.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B41CB72D6293ACDD875D65CB5145BC61 /* SDImageAPNGCoder.m in Sources */ = {isa = PBXBuildFile; fileRef = ED0FB37DC721A3E9DE1DC9C58BF6AD8B /* SDImageAPNGCoder.m */; };
+		B487B4C8D672BB8A293A60A14C235F6E /* SDWebImage-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = CE6367912E3C5B40FB288DEE9D6E3BCF /* SDWebImage-dummy.m */; };
+		B6CB4FB11663FBCCC02969C9C9830BB2 /* NSButton+WebCache.h in Headers */ = {isa = PBXBuildFile; fileRef = B4E5ABAFFF9D9DC6F77D3CFBEEC6A92B /* NSButton+WebCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B7E6D14A5433BF28877E97575E3EA746 /* SDAnimatedImageView.m in Sources */ = {isa = PBXBuildFile; fileRef = 0D7448E1DCFAAADCB39E609F4A6E2971 /* SDAnimatedImageView.m */; };
+		B7E748B62564BE151C40CABB1BFA4706 /* SDImageIOCoder.h in Headers */ = {isa = PBXBuildFile; fileRef = C44EF0F17C75E557A61FA9F89ED8BE83 /* SDImageIOCoder.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B8709BB59E8189D9BA070015D320E66C /* UIImage+MultiFormat.m in Sources */ = {isa = PBXBuildFile; fileRef = 4113868B35FD534A0392484A8C4BDB03 /* UIImage+MultiFormat.m */; };
+		BA10AD9138A91E53DF1A6A68B39A58EA /* SDImageCodersManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 3C0A0E7539DD544E2A50C664D8FE23C2 /* SDImageCodersManager.m */; };
+		BDFEBC7B9AA7F5A423D221E35091D39A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7676F042BCE9C7D465CE13B3EBA6E50B /* Foundation.framework */; };
+		BF9FF87085216F8D5B762F01F8D2C757 /* CNLiveCycleScrollView-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 3CCFBDEFB57A465781C2879AE170905F /* CNLiveCycleScrollView-dummy.m */; };
+		C60AFE771956AA3D18FE7AEBA54D81D0 /* SDWebImageError.h in Headers */ = {isa = PBXBuildFile; fileRef = 379C84D9A8F444D6C065578BE711E969 /* SDWebImageError.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C82A27FCB320EFADFABF6280FFAB8E4E /* SDWebImageDownloaderOperation.m in Sources */ = {isa = PBXBuildFile; fileRef = 11E320674C481A3BD08E6840AB537D92 /* SDWebImageDownloaderOperation.m */; };
+		D52BC89092561C85280F48AF24B499F3 /* SDImageCache.m in Sources */ = {isa = PBXBuildFile; fileRef = CB6B38615A3DB9B02123436E6FFDDCC4 /* SDImageCache.m */; };
+		D59D82CC4A490F5E86BC2C8000570596 /* UIView+WebCacheOperation.m in Sources */ = {isa = PBXBuildFile; fileRef = 84858C6D287D202211A3A58F9015FC17 /* UIView+WebCacheOperation.m */; };
+		D815113534577FFA26D8C7EEE89B1A14 /* SDImageCoder.h in Headers */ = {isa = PBXBuildFile; fileRef = 92C3386B8473EE0F91A5C7862E3DEAF8 /* SDImageCoder.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D85F52546C6098BACACE3CB16E4395A1 /* SDImageCache.h in Headers */ = {isa = PBXBuildFile; fileRef = 4BC37E97689499592AD3714B41810C56 /* SDImageCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DBE42A9797AD877FEF07F035B24DE421 /* SDAnimatedImageView+WebCache.m in Sources */ = {isa = PBXBuildFile; fileRef = 120ECDC84F8FFCE29C85E31F5DEF1F4B /* SDAnimatedImageView+WebCache.m */; };
+		E1122E1EC1F4C420FC97892965739693 /* CNLiveCycleScrollView.m in Sources */ = {isa = PBXBuildFile; fileRef = 2DE3801F9969FFB57F2B26A46876AB94 /* CNLiveCycleScrollView.m */; };
+		E3B5B37353FDB2D0AD46530FBADCDBB4 /* SDImageCachesManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 1A06990F9BF90C59C3A8F732B9BC61A1 /* SDImageCachesManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E4469E3F8C6DAFA86AEE40F5A7DDA057 /* SDImageLoadersManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 79F2C0367D8A80FD846F2D79A674EB83 /* SDImageLoadersManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EACCF600C56240EA43EF816AF616F1FC /* SDWebImageError.m in Sources */ = {isa = PBXBuildFile; fileRef = C9FDE06B682CDDEC68B266B43B6B5EAA /* SDWebImageError.m */; };
+		EB3B5C75634ABCEC7822A1B963CDD813 /* UIImage+GIF.m in Sources */ = {isa = PBXBuildFile; fileRef = D64DCE5CE50CC63F5C997D00A0AA07DB /* UIImage+GIF.m */; };
+		EC53141A2BF0CC153BC95406CDA10331 /* SDWebImage.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9B6B6A1E41F1C3B90070AF645950D3FD /* SDWebImage.framework */; };
+		EFCEC6DAD364F8A89F5BDE11CA8C3A8A /* UIButton+WebCache.m in Sources */ = {isa = PBXBuildFile; fileRef = 21669F27DE3FEB1D8082E625A0ED686D /* UIButton+WebCache.m */; };
+		F0E821377D92196438C414B73C2AB1C3 /* SDWebImageDownloader.h in Headers */ = {isa = PBXBuildFile; fileRef = 314338985A617C2721490E9EB28870B7 /* SDWebImageDownloader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F246F3855F9C09A1C8D913C71A5F2ABF /* SDImageLoadersManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 5AFE85BFECDD6B9D85D67803017EC5BB /* SDImageLoadersManager.m */; };
+		F56453D32170AAFFD3C5E4932034DAE6 /* UIImageView+WebCache.h in Headers */ = {isa = PBXBuildFile; fileRef = 82D7AA8C7E3599F2B40AD19C832EB019 /* UIImageView+WebCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F633DFCD231DC684F473F776EA3F02B5 /* SDImageCoderHelper.h in Headers */ = {isa = PBXBuildFile; fileRef = 3DF21B074432AF179609FD231CB131EE /* SDImageCoderHelper.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F807657F3F7CD45142AE03C457A4E27D /* UIImage+Transform.h in Headers */ = {isa = PBXBuildFile; fileRef = E2E0CB6CD2D37F075BCFA28B6C6859F8 /* UIImage+Transform.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F91F5D37C377C73307A977E6AA22D2B6 /* SDWebImageDownloader.m in Sources */ = {isa = PBXBuildFile; fileRef = 5EEA5346EFD3FAB9BBCFFD71968D87A8 /* SDWebImageDownloader.m */; };
+		FA4963E96B254D65ECABC97E733A101E /* Pods-CNLiveCycleScrollView_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 6B94BB78C194F144E7DE844217C014CB /* Pods-CNLiveCycleScrollView_Tests-dummy.m */; };
+		FA6226AAD2F19F387A8B114EB20870DE /* SDWebImageDownloaderConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = 0BDE328ED1A8DE17C2D7C6DDDE549E33 /* SDWebImageDownloaderConfig.m */; };
+		FBF58AD5D108C038B8FF72C77AB8B7C6 /* NSData+ImageContentType.m in Sources */ = {isa = PBXBuildFile; fileRef = 74CE736B0F6EEAE39D5C398D4B8EF899 /* NSData+ImageContentType.m */; };
+		FD49266BC8508E90BBB72663B8121EB4 /* Pods-CNLiveCycleScrollView_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 753B2D15948E69C3DBE9D1208322292E /* Pods-CNLiveCycleScrollView_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FDD9A01F3D4B2F724E384CF257E1576A /* NSButton+WebCache.m in Sources */ = {isa = PBXBuildFile; fileRef = 8378677374FA00ED1BC382F27CBC9E32 /* NSButton+WebCache.m */; };
+		FE6CD3E51269901BD8B084A8A150B50A /* UIImage+ForceDecode.h in Headers */ = {isa = PBXBuildFile; fileRef = 8A7C0C644855A98C5DA8D72F8A036482 /* UIImage+ForceDecode.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FED95D0071FF562763B91AD151BBA066 /* SDWebImageTransition.h in Headers */ = {isa = PBXBuildFile; fileRef = 5500884A618DB976441C4792ED977CC3 /* SDWebImageTransition.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1865CE000B6E8B3E629A37CD8BC9AA2D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A80227B6948EB310BDF5AACC638AB9B2;
+			remoteInfo = SDWebImage;
+		};
+		83487DF9329376D86D8C7316884BACE0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A80227B6948EB310BDF5AACC638AB9B2;
+			remoteInfo = SDWebImage;
+		};
+		A45C362ACE9455889695F262C6C2E9B9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AB68A77528ABCD2AB5142BAE10AC5DC5;
+			remoteInfo = "Pods-CNLiveCycleScrollView_Example";
+		};
+		CD7E2C52E279B6BCFD2BBAA1327B8C9A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A80227B6948EB310BDF5AACC638AB9B2;
+			remoteInfo = SDWebImage;
+		};
+		F666CECE9987C66F2969508E5017BECD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CB58AA7B63F0CAF202326B51D8C70FF0;
+			remoteInfo = CNLiveCycleScrollView;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		023FBAAF773FC113824352D0171F0A1C /* UIImageView+HighlightedWebCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImageView+HighlightedWebCache.h"; path = "SDWebImage/UIImageView+HighlightedWebCache.h"; sourceTree = "<group>"; };
+		04A6792FCB5BE72B76545C2DAAFFA906 /* Pods-CNLiveCycleScrollView_Example-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-CNLiveCycleScrollView_Example-resources.sh"; sourceTree = "<group>"; };
+		071791CA5B1948946A8E7AD94EA92198 /* UIImage+GIF.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+GIF.h"; path = "SDWebImage/UIImage+GIF.h"; sourceTree = "<group>"; };
+		0BDE328ED1A8DE17C2D7C6DDDE549E33 /* SDWebImageDownloaderConfig.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDWebImageDownloaderConfig.m; path = SDWebImage/SDWebImageDownloaderConfig.m; sourceTree = "<group>"; };
+		0D7448E1DCFAAADCB39E609F4A6E2971 /* SDAnimatedImageView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDAnimatedImageView.m; path = SDWebImage/SDAnimatedImageView.m; sourceTree = "<group>"; };
+		0DD7ECF938CCB0C8A46BF9D192DD98AD /* Pods_CNLiveCycleScrollView_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CNLiveCycleScrollView_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		0E4969A8C1BC8603CCF7D9118CC2C092 /* UIView+WebCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+WebCache.h"; path = "SDWebImage/UIView+WebCache.h"; sourceTree = "<group>"; };
+		0ED08441A76441E722AC812609F8925B /* SDWebImageDefine.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDWebImageDefine.h; path = SDWebImage/SDWebImageDefine.h; sourceTree = "<group>"; };
+		0ED8DA2C210AEE66F8556431112BE726 /* UIView+WebCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+WebCache.m"; path = "SDWebImage/UIView+WebCache.m"; sourceTree = "<group>"; };
+		102FEC8BE42D48B776C3B9C1DECFD8F0 /* Pods-CNLiveCycleScrollView_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-CNLiveCycleScrollView_Example.modulemap"; sourceTree = "<group>"; };
+		11E320674C481A3BD08E6840AB537D92 /* SDWebImageDownloaderOperation.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDWebImageDownloaderOperation.m; path = SDWebImage/SDWebImageDownloaderOperation.m; sourceTree = "<group>"; };
+		120ECDC84F8FFCE29C85E31F5DEF1F4B /* SDAnimatedImageView+WebCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "SDAnimatedImageView+WebCache.m"; path = "SDWebImage/SDAnimatedImageView+WebCache.m"; sourceTree = "<group>"; };
+		12B241A0B11203F2F79589BA477ED4DE /* SDWebImageIndicator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDWebImageIndicator.m; path = SDWebImage/SDWebImageIndicator.m; sourceTree = "<group>"; };
+		17E53C33268306BEA1C25DB7F38D13C6 /* SDWebImageCacheKeyFilter.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDWebImageCacheKeyFilter.m; path = SDWebImage/SDWebImageCacheKeyFilter.m; sourceTree = "<group>"; };
+		1893F6137C263325E8FFE7209A152136 /* SDImageCodersManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDImageCodersManager.h; path = SDWebImage/SDImageCodersManager.h; sourceTree = "<group>"; };
+		1A06990F9BF90C59C3A8F732B9BC61A1 /* SDImageCachesManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDImageCachesManager.h; path = SDWebImage/SDImageCachesManager.h; sourceTree = "<group>"; };
+		1C7A2591D7B260E5BF9A84976DB5F6BD /* UIImage+Metadata.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+Metadata.h"; path = "SDWebImage/UIImage+Metadata.h"; sourceTree = "<group>"; };
+		1E935132326601BF1599C0F814EC6675 /* SDImageTransformer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDImageTransformer.h; path = SDWebImage/SDImageTransformer.h; sourceTree = "<group>"; };
+		201DDF620EB12684371BBA56090041EA /* Pods-CNLiveCycleScrollView_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CNLiveCycleScrollView_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		2058C0CBF7575EEC626BADE48F4B086B /* CNLiveCycleScrollView-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CNLiveCycleScrollView-umbrella.h"; sourceTree = "<group>"; };
+		21669F27DE3FEB1D8082E625A0ED686D /* UIButton+WebCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIButton+WebCache.m"; path = "SDWebImage/UIButton+WebCache.m"; sourceTree = "<group>"; };
+		2367D0A51354F89F27A71C0969F45E0F /* CNLiveCycleScrollView.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = CNLiveCycleScrollView.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		25D4FCF223003B3E4CF02F918694B22F /* SDImageCacheDefine.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDImageCacheDefine.m; path = SDWebImage/SDImageCacheDefine.m; sourceTree = "<group>"; };
+		2643EA13C21A336C1B4E8CF30834ADAE /* SDAnimatedImageRep.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDAnimatedImageRep.m; path = SDWebImage/SDAnimatedImageRep.m; sourceTree = "<group>"; };
+		26FC5812E7B5AC16E0FAA725CFD73E25 /* CNLiveCycleScrollViewCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CNLiveCycleScrollViewCell.h; path = CNLiveCycleScrollView/Classes/CNLiveCycleScrollViewCell.h; sourceTree = "<group>"; };
+		28ACBB6619EAD2D83FA8D615CDFB4FCA /* SDImageAPNGCoder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDImageAPNGCoder.h; path = SDWebImage/SDImageAPNGCoder.h; sourceTree = "<group>"; };
+		29E56C1A502731636E08DC8554AB5F6B /* Pods_CNLiveCycleScrollView_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CNLiveCycleScrollView_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		2BDD28DE4B5A3CDD8490B711D49329B7 /* SDWebImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDWebImage.h; path = WebImage/SDWebImage.h; sourceTree = "<group>"; };
+		2C8284567840BDB171FE4BD18227137D /* SDWebImageDownloaderConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDWebImageDownloaderConfig.h; path = SDWebImage/SDWebImageDownloaderConfig.h; sourceTree = "<group>"; };
+		2D420BBD709B8AB304CB25F73A7480A8 /* SDWebImageTransition.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDWebImageTransition.m; path = SDWebImage/SDWebImageTransition.m; sourceTree = "<group>"; };
+		2D780E5FF1A755384EC433AE8E7F4AF3 /* SDWebImageCacheSerializer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDWebImageCacheSerializer.h; path = SDWebImage/SDWebImageCacheSerializer.h; sourceTree = "<group>"; };
+		2DE3801F9969FFB57F2B26A46876AB94 /* CNLiveCycleScrollView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CNLiveCycleScrollView.m; path = CNLiveCycleScrollView/Classes/CNLiveCycleScrollView.m; sourceTree = "<group>"; };
+		314338985A617C2721490E9EB28870B7 /* SDWebImageDownloader.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDWebImageDownloader.h; path = SDWebImage/SDWebImageDownloader.h; sourceTree = "<group>"; };
+		344C52E65963151882C2118B6D33102D /* SDWebImageDefine.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDWebImageDefine.m; path = SDWebImage/SDWebImageDefine.m; sourceTree = "<group>"; };
+		379C84D9A8F444D6C065578BE711E969 /* SDWebImageError.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDWebImageError.h; path = SDWebImage/SDWebImageError.h; sourceTree = "<group>"; };
+		398DB80F0AB09436E27A6BE8318AA02B /* SDWebImageCompat.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDWebImageCompat.m; path = SDWebImage/SDWebImageCompat.m; sourceTree = "<group>"; };
+		3BE29F2D7265FF738E35EB2715ABF792 /* SDWebImageDownloaderRequestModifier.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDWebImageDownloaderRequestModifier.h; path = SDWebImage/SDWebImageDownloaderRequestModifier.h; sourceTree = "<group>"; };
+		3BE90E1EC60D72E78B47C94EC93B4C63 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3C0A0E7539DD544E2A50C664D8FE23C2 /* SDImageCodersManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDImageCodersManager.m; path = SDWebImage/SDImageCodersManager.m; sourceTree = "<group>"; };
+		3C3D8252BFC00F8AB140C3AFEDF4E753 /* SDWebImageDownloaderRequestModifier.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDWebImageDownloaderRequestModifier.m; path = SDWebImage/SDWebImageDownloaderRequestModifier.m; sourceTree = "<group>"; };
+		3CCFBDEFB57A465781C2879AE170905F /* CNLiveCycleScrollView-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "CNLiveCycleScrollView-dummy.m"; sourceTree = "<group>"; };
+		3D3194F00E7FD2CA417FFA6E47253428 /* CNLiveCycleScrollViewFlowLayout.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CNLiveCycleScrollViewFlowLayout.m; path = CNLiveCycleScrollView/Classes/CNLiveCycleScrollViewFlowLayout.m; sourceTree = "<group>"; };
+		3DF21B074432AF179609FD231CB131EE /* SDImageCoderHelper.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDImageCoderHelper.h; path = SDWebImage/SDImageCoderHelper.h; sourceTree = "<group>"; };
+		4113868B35FD534A0392484A8C4BDB03 /* UIImage+MultiFormat.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+MultiFormat.m"; path = "SDWebImage/UIImage+MultiFormat.m"; sourceTree = "<group>"; };
+		423B5B889483BD35316D83F223033118 /* Pods-CNLiveCycleScrollView_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-CNLiveCycleScrollView_Tests.modulemap"; sourceTree = "<group>"; };
+		47C327AA3AEF67F672B2AFAC891C0D90 /* SDImageCoder.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDImageCoder.m; path = SDWebImage/SDImageCoder.m; sourceTree = "<group>"; };
+		485CCE6D55B7F66AE839692E17752D73 /* Pods-CNLiveCycleScrollView_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CNLiveCycleScrollView_Example.release.xcconfig"; sourceTree = "<group>"; };
+		495B182CDA96857E593EF86A9D73A7B5 /* Pods-CNLiveCycleScrollView_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-CNLiveCycleScrollView_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		4BC37E97689499592AD3714B41810C56 /* SDImageCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDImageCache.h; path = SDWebImage/SDImageCache.h; sourceTree = "<group>"; };
+		4CA11F09DEA1DC76AE937EF6F23904AD /* SDAnimatedImageRep.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDAnimatedImageRep.h; path = SDWebImage/SDAnimatedImageRep.h; sourceTree = "<group>"; };
+		5260B1E46F69E02F24D7A81CCC95C1C7 /* SDImageFrame.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDImageFrame.m; path = SDWebImage/SDImageFrame.m; sourceTree = "<group>"; };
+		5348F20CF9783CEE44BF25538651581B /* SDImageCachesManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDImageCachesManager.m; path = SDWebImage/SDImageCachesManager.m; sourceTree = "<group>"; };
+		538F5DBA895163894251FFD914A70323 /* Pods-CNLiveCycleScrollView_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-CNLiveCycleScrollView_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		5490CE7D32BAF3DFB8F266EC3D133ABA /* Pods-CNLiveCycleScrollView_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-CNLiveCycleScrollView_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		5500884A618DB976441C4792ED977CC3 /* SDWebImageTransition.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDWebImageTransition.h; path = SDWebImage/SDWebImageTransition.h; sourceTree = "<group>"; };
+		55B162073D8C0B4EC2E47255ED833167 /* Pods-CNLiveCycleScrollView_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CNLiveCycleScrollView_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		59A6A23B551C7268B7454CB4FE26D396 /* CNLiveCycleScrollViewFlowLayout.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CNLiveCycleScrollViewFlowLayout.h; path = CNLiveCycleScrollView/Classes/CNLiveCycleScrollViewFlowLayout.h; sourceTree = "<group>"; };
+		5AFE85BFECDD6B9D85D67803017EC5BB /* SDImageLoadersManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDImageLoadersManager.m; path = SDWebImage/SDImageLoadersManager.m; sourceTree = "<group>"; };
+		5E62F1A2A185F64A5595D411199AE25E /* UIImageView+WebCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImageView+WebCache.m"; path = "SDWebImage/UIImageView+WebCache.m"; sourceTree = "<group>"; };
+		5EEA5346EFD3FAB9BBCFFD71968D87A8 /* SDWebImageDownloader.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDWebImageDownloader.m; path = SDWebImage/SDWebImageDownloader.m; sourceTree = "<group>"; };
+		5FB44B1AF43CEADC8930A6E03D7E7CD5 /* CNLiveCycleScrollView.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; path = CNLiveCycleScrollView.podspec; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		68E78F59DDAB448491B4F734AC77495C /* SDAnimatedImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDAnimatedImage.h; path = SDWebImage/SDAnimatedImage.h; sourceTree = "<group>"; };
+		6AE198536664CC3B00AE4C279F003D0E /* CNLiveCycleScrollViewCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CNLiveCycleScrollViewCell.m; path = CNLiveCycleScrollView/Classes/CNLiveCycleScrollViewCell.m; sourceTree = "<group>"; };
+		6B94BB78C194F144E7DE844217C014CB /* Pods-CNLiveCycleScrollView_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-CNLiveCycleScrollView_Tests-dummy.m"; sourceTree = "<group>"; };
+		73108EFCE451D20F0C3490D980655957 /* SDWebImage-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SDWebImage-prefix.pch"; sourceTree = "<group>"; };
+		74CE736B0F6EEAE39D5C398D4B8EF899 /* NSData+ImageContentType.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSData+ImageContentType.m"; path = "SDWebImage/NSData+ImageContentType.m"; sourceTree = "<group>"; };
+		74F56758F04C5FDA04AFE770857EDB96 /* SDWebImageOperation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDWebImageOperation.h; path = SDWebImage/SDWebImageOperation.h; sourceTree = "<group>"; };
+		753B2D15948E69C3DBE9D1208322292E /* Pods-CNLiveCycleScrollView_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-CNLiveCycleScrollView_Example-umbrella.h"; sourceTree = "<group>"; };
+		7676F042BCE9C7D465CE13B3EBA6E50B /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS12.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		771D815F46C2B23467B2D4FBD77D3A68 /* SDWebImagePrefetcher.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDWebImagePrefetcher.h; path = SDWebImage/SDWebImagePrefetcher.h; sourceTree = "<group>"; };
+		7734EAEB23F6EA508890E634801651A4 /* SDWebImage.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SDWebImage.modulemap; sourceTree = "<group>"; };
+		79416D684AE09E145DAC9B276F8CE2B5 /* SDWebImageManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDWebImageManager.m; path = SDWebImage/SDWebImageManager.m; sourceTree = "<group>"; };
+		79F2C0367D8A80FD846F2D79A674EB83 /* SDImageLoadersManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDImageLoadersManager.h; path = SDWebImage/SDImageLoadersManager.h; sourceTree = "<group>"; };
+		7F59913ADC692D0C2738526395E91E1C /* CNLiveCycleScrollView.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CNLiveCycleScrollView.xcconfig; sourceTree = "<group>"; };
+		81A57602A313881C335A0794FD04A7AC /* NSImage+Compatibility.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSImage+Compatibility.m"; path = "SDWebImage/NSImage+Compatibility.m"; sourceTree = "<group>"; };
+		82D7AA8C7E3599F2B40AD19C832EB019 /* UIImageView+WebCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImageView+WebCache.h"; path = "SDWebImage/UIImageView+WebCache.h"; sourceTree = "<group>"; };
+		831066CE15410863313A4EFD1246AD82 /* SDImageCacheConfig.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDImageCacheConfig.m; path = SDWebImage/SDImageCacheConfig.m; sourceTree = "<group>"; };
+		8378677374FA00ED1BC382F27CBC9E32 /* NSButton+WebCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSButton+WebCache.m"; path = "SDWebImage/NSButton+WebCache.m"; sourceTree = "<group>"; };
+		84858C6D287D202211A3A58F9015FC17 /* UIView+WebCacheOperation.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+WebCacheOperation.m"; path = "SDWebImage/UIView+WebCacheOperation.m"; sourceTree = "<group>"; };
+		8A172CFEEC59514C62865122ACBD5D45 /* SDImageFrame.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDImageFrame.h; path = SDWebImage/SDImageFrame.h; sourceTree = "<group>"; };
+		8A7C0C644855A98C5DA8D72F8A036482 /* UIImage+ForceDecode.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+ForceDecode.h"; path = "SDWebImage/UIImage+ForceDecode.h"; sourceTree = "<group>"; };
+		8B0473971F150B2404D33FEC501AAE6C /* SDWebImageCacheKeyFilter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDWebImageCacheKeyFilter.h; path = SDWebImage/SDWebImageCacheKeyFilter.h; sourceTree = "<group>"; };
+		8BB6428C6EE0717C1C34AFB637F33CF7 /* SDImageTransformer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDImageTransformer.m; path = SDWebImage/SDImageTransformer.m; sourceTree = "<group>"; };
+		8BE94B262A772DAE653A665B7CD9107B /* SDAnimatedImage.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDAnimatedImage.m; path = SDWebImage/SDAnimatedImage.m; sourceTree = "<group>"; };
+		8F9FC57828643DE3282A5A3F71239921 /* Pods-CNLiveCycleScrollView_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-CNLiveCycleScrollView_Example-dummy.m"; sourceTree = "<group>"; };
+		92C3386B8473EE0F91A5C7862E3DEAF8 /* SDImageCoder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDImageCoder.h; path = SDWebImage/SDImageCoder.h; sourceTree = "<group>"; };
+		93A4A3777CF96A4AAC1D13BA6DCCEA73 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		95D4B64F214EF26F6F3615CA5AD6F2BA /* NSImage+Compatibility.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSImage+Compatibility.h"; path = "SDWebImage/NSImage+Compatibility.h"; sourceTree = "<group>"; };
+		9ACA3D5867CC7465AD6AEA68DAF89D87 /* CNLiveCycleScrollView.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = CNLiveCycleScrollView.modulemap; sourceTree = "<group>"; };
+		9B2F5BC8469ED69E548C7051FA31A815 /* SDImageCacheDefine.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDImageCacheDefine.h; path = SDWebImage/SDImageCacheDefine.h; sourceTree = "<group>"; };
+		9B3DEA4142F14DD865EB10B0DEC6E309 /* SDWebImageManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDWebImageManager.h; path = SDWebImage/SDWebImageManager.h; sourceTree = "<group>"; };
+		9B6B6A1E41F1C3B90070AF645950D3FD /* SDWebImage.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = SDWebImage.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9E8FBD1154DD79DFE9A6463F6B631113 /* SDWebImage.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = SDWebImage.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9EFCEBCC8648D07CB6FBD4CB58D45603 /* SDMemoryCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDMemoryCache.h; path = SDWebImage/SDMemoryCache.h; sourceTree = "<group>"; };
+		A0952E37EF2F709D4AE58815FAD1928C /* Pods-CNLiveCycleScrollView_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-CNLiveCycleScrollView_Example-frameworks.sh"; sourceTree = "<group>"; };
+		A3265BFE5BA441A33AAE2BEE9A038B82 /* SDWebImageDownloaderOperation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDWebImageDownloaderOperation.h; path = SDWebImage/SDWebImageDownloaderOperation.h; sourceTree = "<group>"; };
+		A54CFCD082B9C0E2D9BC32227C69C6AC /* NSData+ImageContentType.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSData+ImageContentType.h"; path = "SDWebImage/NSData+ImageContentType.h"; sourceTree = "<group>"; };
+		A64B0538D46FA5663698541639DFC1D2 /* Pods-CNLiveCycleScrollView_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CNLiveCycleScrollView_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		A7001B7E65B741FFAF1A73F4D03133D8 /* UIImage+Metadata.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+Metadata.m"; path = "SDWebImage/UIImage+Metadata.m"; sourceTree = "<group>"; };
+		ADE4690003AD1D63BBBED1F4FEDA954A /* UIImageView+HighlightedWebCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImageView+HighlightedWebCache.m"; path = "SDWebImage/UIImageView+HighlightedWebCache.m"; sourceTree = "<group>"; };
+		B057B7ADBE6A9F52AE484FC04B5E0EE6 /* SDWebImage.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SDWebImage.xcconfig; sourceTree = "<group>"; };
+		B27FF7F86B95BDA01F0AFC73F7633775 /* Pods-CNLiveCycleScrollView_Tests-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-CNLiveCycleScrollView_Tests-resources.sh"; sourceTree = "<group>"; };
+		B4E5ABAFFF9D9DC6F77D3CFBEEC6A92B /* NSButton+WebCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSButton+WebCache.h"; path = "SDWebImage/NSButton+WebCache.h"; sourceTree = "<group>"; };
+		B6348D483820FB0855EE08A6A54598C7 /* CNLiveCycleScrollView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CNLiveCycleScrollView.h; path = CNLiveCycleScrollView/Classes/CNLiveCycleScrollView.h; sourceTree = "<group>"; };
+		B63590E16145F63544C520C0F6F53EEE /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS12.0.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
+		B733BBEDB93DECED79CFE70166D85DEC /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		B739458937D5D694897D68BB64E83288 /* SDDiskCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDDiskCache.m; path = SDWebImage/SDDiskCache.m; sourceTree = "<group>"; };
+		B8A2774AE23EF5A3ED5EF1838485E0EC /* SDImageLoader.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDImageLoader.h; path = SDWebImage/SDImageLoader.h; sourceTree = "<group>"; };
+		BB16FBB0E7F07D87ABA06523F282EDEC /* ImageIO.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ImageIO.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS12.0.sdk/System/Library/Frameworks/ImageIO.framework; sourceTree = DEVELOPER_DIR; };
+		BD8F69112BD30B17AD206AB9DEF283D2 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BE06AADAB925E91A9F8B5B030862F7A5 /* SDWebImageIndicator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDWebImageIndicator.h; path = SDWebImage/SDWebImageIndicator.h; sourceTree = "<group>"; };
+		BE71EA5519023BABB0C1C4192592BEE1 /* Pods-CNLiveCycleScrollView_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-CNLiveCycleScrollView_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		BFCD82B06177F1A2A55C740371DD5E14 /* Pods-CNLiveCycleScrollView_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-CNLiveCycleScrollView_Tests-umbrella.h"; sourceTree = "<group>"; };
+		C2AA8335956D5811EDE9C97F3824E006 /* UIView+WebCacheOperation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+WebCacheOperation.h"; path = "SDWebImage/UIView+WebCacheOperation.h"; sourceTree = "<group>"; };
+		C35AACE588C6EE672358A10ED41DED9D /* UIImage+ForceDecode.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+ForceDecode.m"; path = "SDWebImage/UIImage+ForceDecode.m"; sourceTree = "<group>"; };
+		C44EF0F17C75E557A61FA9F89ED8BE83 /* SDImageIOCoder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDImageIOCoder.h; path = SDWebImage/SDImageIOCoder.h; sourceTree = "<group>"; };
+		C57B518577D684D8549A86981C25438C /* SDAnimatedImageView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDAnimatedImageView.h; path = SDWebImage/SDAnimatedImageView.h; sourceTree = "<group>"; };
+		C6104400D25F7B28C7C5731D28814245 /* SDImageGIFCoder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDImageGIFCoder.h; path = SDWebImage/SDImageGIFCoder.h; sourceTree = "<group>"; };
+		C94D92661DF1376B4FFF63FE21AD0E13 /* SDImageLoader.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDImageLoader.m; path = SDWebImage/SDImageLoader.m; sourceTree = "<group>"; };
+		C9DDED56BBF21C09BCDF11FCBCE4EF3B /* UIButton+WebCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIButton+WebCache.h"; path = "SDWebImage/UIButton+WebCache.h"; sourceTree = "<group>"; };
+		C9FDE06B682CDDEC68B266B43B6B5EAA /* SDWebImageError.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDWebImageError.m; path = SDWebImage/SDWebImageError.m; sourceTree = "<group>"; };
+		CAAE7C97B5B5CF120D3D7232AA6FFDDC /* SDDiskCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDDiskCache.h; path = SDWebImage/SDDiskCache.h; sourceTree = "<group>"; };
+		CB6B38615A3DB9B02123436E6FFDDCC4 /* SDImageCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDImageCache.m; path = SDWebImage/SDImageCache.m; sourceTree = "<group>"; };
+		CC285E8ECEFD80C7F1C862167CD0061E /* SDImageCacheConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDImageCacheConfig.h; path = SDWebImage/SDImageCacheConfig.h; sourceTree = "<group>"; };
+		CE6367912E3C5B40FB288DEE9D6E3BCF /* SDWebImage-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SDWebImage-dummy.m"; sourceTree = "<group>"; };
+		D5896F84C316CA501D4019AEF2FD684E /* SDWebImageCacheSerializer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDWebImageCacheSerializer.m; path = SDWebImage/SDWebImageCacheSerializer.m; sourceTree = "<group>"; };
+		D5B0BCEFCB6E09949FE588AB96DF90C2 /* Pods-CNLiveCycleScrollView_Tests-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-CNLiveCycleScrollView_Tests-frameworks.sh"; sourceTree = "<group>"; };
+		D64DCE5CE50CC63F5C997D00A0AA07DB /* UIImage+GIF.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+GIF.m"; path = "SDWebImage/UIImage+GIF.m"; sourceTree = "<group>"; };
+		D6C32CCD1371AB87AAFC12781ACAAAF1 /* SDImageGIFCoder.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDImageGIFCoder.m; path = SDWebImage/SDImageGIFCoder.m; sourceTree = "<group>"; };
+		D86E222265E6B6844345F809BECCE92A /* SDWebImageCompat.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SDWebImageCompat.h; path = SDWebImage/SDWebImageCompat.h; sourceTree = "<group>"; };
+		E19311ACD2A54410D4E925242F00C752 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		E2E0CB6CD2D37F075BCFA28B6C6859F8 /* UIImage+Transform.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+Transform.h"; path = "SDWebImage/UIImage+Transform.h"; sourceTree = "<group>"; };
+		E6DB719BE1EF9065F3DEA4DB6BB1C1A5 /* SDWebImagePrefetcher.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDWebImagePrefetcher.m; path = SDWebImage/SDWebImagePrefetcher.m; sourceTree = "<group>"; };
+		E8C2AEE848A8B65B354B366FD0D889F9 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		ED0FB37DC721A3E9DE1DC9C58BF6AD8B /* SDImageAPNGCoder.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDImageAPNGCoder.m; path = SDWebImage/SDImageAPNGCoder.m; sourceTree = "<group>"; };
+		EDCF6F309F40C661E8A03E978567BD9D /* SDAnimatedImageView+WebCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "SDAnimatedImageView+WebCache.h"; path = "SDWebImage/SDAnimatedImageView+WebCache.h"; sourceTree = "<group>"; };
+		F57DDC1D4A846B870B969A1A549C1E23 /* SDImageIOCoder.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDImageIOCoder.m; path = SDWebImage/SDImageIOCoder.m; sourceTree = "<group>"; };
+		F645625BA5D3DE1EAA87D55A7906C983 /* SDMemoryCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDMemoryCache.m; path = SDWebImage/SDMemoryCache.m; sourceTree = "<group>"; };
+		F94E3AF3EBD951D6DC0B45C0C2A449D0 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F9FDBDF7E7EA312B7B94DA69FCD47561 /* SDImageCoderHelper.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SDImageCoderHelper.m; path = SDWebImage/SDImageCoderHelper.m; sourceTree = "<group>"; };
+		FE017A70264BFCC4674915BF483C1993 /* UIImage+MultiFormat.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+MultiFormat.h"; path = "SDWebImage/UIImage+MultiFormat.h"; sourceTree = "<group>"; };
+		FE479E1BBAD27363F4DD7C7B4E2A600C /* CNLiveCycleScrollView-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CNLiveCycleScrollView-prefix.pch"; sourceTree = "<group>"; };
+		FEF6226B920BDAC07318BC38F0F552D7 /* UIImage+Transform.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+Transform.m"; path = "SDWebImage/UIImage+Transform.m"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6491831AF04D39287937FD4477F2F17F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D524FA9F7909CCE8F1E2B367D195981 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98D99A2266861520978DCA9A398A83DB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0EAC7D723312416C1D039ADF4FC0F4A1 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C99B299430C70D5EC5A98E47662F6CC5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A0E57055C28BA2F642C3D1BF9577D6D /* Foundation.framework in Frameworks */,
+				EC53141A2BF0CC153BC95406CDA10331 /* SDWebImage.framework in Frameworks */,
+				3F41654F9D5C1CCC87EA1B56ACEFD000 /* UIKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D84FDFAE877ED9E87731CA6F43F67036 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BDFEBC7B9AA7F5A423D221E35091D39A /* Foundation.framework in Frameworks */,
+				40BF28DFE221D2E907288C8A8EC79549 /* ImageIO.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		349E9858F53A09EA45A5DA552C8C307A /* SDWebImage */ = {
+			isa = PBXGroup;
+			children = (
+				CFF69830BDEDCCA776B14330A4369EA6 /* Core */,
+				9A398EBC82F6053E16DD34A468924990 /* Support Files */,
+			);
+			path = SDWebImage;
+			sourceTree = "<group>";
+		};
+		4715BC2C16F3E23A315E544C9DE7F917 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				588A86A433F5F9ED3563A98192FD8EDA /* Pods-CNLiveCycleScrollView_Example */,
+				6CC61AC55174988B297773299EFD084C /* Pods-CNLiveCycleScrollView_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		588A86A433F5F9ED3563A98192FD8EDA /* Pods-CNLiveCycleScrollView_Example */ = {
+			isa = PBXGroup;
+			children = (
+				3BE90E1EC60D72E78B47C94EC93B4C63 /* Info.plist */,
+				102FEC8BE42D48B776C3B9C1DECFD8F0 /* Pods-CNLiveCycleScrollView_Example.modulemap */,
+				538F5DBA895163894251FFD914A70323 /* Pods-CNLiveCycleScrollView_Example-acknowledgements.markdown */,
+				BE71EA5519023BABB0C1C4192592BEE1 /* Pods-CNLiveCycleScrollView_Example-acknowledgements.plist */,
+				8F9FC57828643DE3282A5A3F71239921 /* Pods-CNLiveCycleScrollView_Example-dummy.m */,
+				A0952E37EF2F709D4AE58815FAD1928C /* Pods-CNLiveCycleScrollView_Example-frameworks.sh */,
+				04A6792FCB5BE72B76545C2DAAFFA906 /* Pods-CNLiveCycleScrollView_Example-resources.sh */,
+				753B2D15948E69C3DBE9D1208322292E /* Pods-CNLiveCycleScrollView_Example-umbrella.h */,
+				55B162073D8C0B4EC2E47255ED833167 /* Pods-CNLiveCycleScrollView_Example.debug.xcconfig */,
+				485CCE6D55B7F66AE839692E17752D73 /* Pods-CNLiveCycleScrollView_Example.release.xcconfig */,
+			);
+			name = "Pods-CNLiveCycleScrollView_Example";
+			path = "Target Support Files/Pods-CNLiveCycleScrollView_Example";
+			sourceTree = "<group>";
+		};
+		6CC61AC55174988B297773299EFD084C /* Pods-CNLiveCycleScrollView_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				E8C2AEE848A8B65B354B366FD0D889F9 /* Info.plist */,
+				423B5B889483BD35316D83F223033118 /* Pods-CNLiveCycleScrollView_Tests.modulemap */,
+				495B182CDA96857E593EF86A9D73A7B5 /* Pods-CNLiveCycleScrollView_Tests-acknowledgements.markdown */,
+				5490CE7D32BAF3DFB8F266EC3D133ABA /* Pods-CNLiveCycleScrollView_Tests-acknowledgements.plist */,
+				6B94BB78C194F144E7DE844217C014CB /* Pods-CNLiveCycleScrollView_Tests-dummy.m */,
+				D5B0BCEFCB6E09949FE588AB96DF90C2 /* Pods-CNLiveCycleScrollView_Tests-frameworks.sh */,
+				B27FF7F86B95BDA01F0AFC73F7633775 /* Pods-CNLiveCycleScrollView_Tests-resources.sh */,
+				BFCD82B06177F1A2A55C740371DD5E14 /* Pods-CNLiveCycleScrollView_Tests-umbrella.h */,
+				A64B0538D46FA5663698541639DFC1D2 /* Pods-CNLiveCycleScrollView_Tests.debug.xcconfig */,
+				201DDF620EB12684371BBA56090041EA /* Pods-CNLiveCycleScrollView_Tests.release.xcconfig */,
+			);
+			name = "Pods-CNLiveCycleScrollView_Tests";
+			path = "Target Support Files/Pods-CNLiveCycleScrollView_Tests";
+			sourceTree = "<group>";
+		};
+		79E4979DFF059599FB01116CABBF3875 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				5FB44B1AF43CEADC8930A6E03D7E7CD5 /* CNLiveCycleScrollView.podspec */,
+				B733BBEDB93DECED79CFE70166D85DEC /* LICENSE */,
+				E19311ACD2A54410D4E925242F00C752 /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		7DB346D0F39D3F0E887471402A8071AB = {
+			isa = PBXGroup;
+			children = (
+				93A4A3777CF96A4AAC1D13BA6DCCEA73 /* Podfile */,
+				C8BD09C478E418032845E4B1F5DCEE04 /* Development Pods */,
+				F1997356235CE9CA38A9DECB85EFA641 /* Frameworks */,
+				BF4B13718B20D23D5B220FA33C2583D8 /* Pods */,
+				8656BA77CAA74501AA9292DE45D4EFF8 /* Products */,
+				4715BC2C16F3E23A315E544C9DE7F917 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		8315B165715F414F5C1D357C6ABF430A /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				9ACA3D5867CC7465AD6AEA68DAF89D87 /* CNLiveCycleScrollView.modulemap */,
+				7F59913ADC692D0C2738526395E91E1C /* CNLiveCycleScrollView.xcconfig */,
+				3CCFBDEFB57A465781C2879AE170905F /* CNLiveCycleScrollView-dummy.m */,
+				FE479E1BBAD27363F4DD7C7B4E2A600C /* CNLiveCycleScrollView-prefix.pch */,
+				2058C0CBF7575EEC626BADE48F4B086B /* CNLiveCycleScrollView-umbrella.h */,
+				F94E3AF3EBD951D6DC0B45C0C2A449D0 /* Info.plist */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/CNLiveCycleScrollView";
+			sourceTree = "<group>";
+		};
+		8656BA77CAA74501AA9292DE45D4EFF8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2367D0A51354F89F27A71C0969F45E0F /* CNLiveCycleScrollView.framework */,
+				0DD7ECF938CCB0C8A46BF9D192DD98AD /* Pods_CNLiveCycleScrollView_Example.framework */,
+				29E56C1A502731636E08DC8554AB5F6B /* Pods_CNLiveCycleScrollView_Tests.framework */,
+				9E8FBD1154DD79DFE9A6463F6B631113 /* SDWebImage.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9A398EBC82F6053E16DD34A468924990 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				BD8F69112BD30B17AD206AB9DEF283D2 /* Info.plist */,
+				7734EAEB23F6EA508890E634801651A4 /* SDWebImage.modulemap */,
+				B057B7ADBE6A9F52AE484FC04B5E0EE6 /* SDWebImage.xcconfig */,
+				CE6367912E3C5B40FB288DEE9D6E3BCF /* SDWebImage-dummy.m */,
+				73108EFCE451D20F0C3490D980655957 /* SDWebImage-prefix.pch */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/SDWebImage";
+			sourceTree = "<group>";
+		};
+		BF4B13718B20D23D5B220FA33C2583D8 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				349E9858F53A09EA45A5DA552C8C307A /* SDWebImage */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		C8BD09C478E418032845E4B1F5DCEE04 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				F8EEC5A37A85A998FB9BDC781875EE0F /* CNLiveCycleScrollView */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		CFF69830BDEDCCA776B14330A4369EA6 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				B4E5ABAFFF9D9DC6F77D3CFBEEC6A92B /* NSButton+WebCache.h */,
+				8378677374FA00ED1BC382F27CBC9E32 /* NSButton+WebCache.m */,
+				A54CFCD082B9C0E2D9BC32227C69C6AC /* NSData+ImageContentType.h */,
+				74CE736B0F6EEAE39D5C398D4B8EF899 /* NSData+ImageContentType.m */,
+				95D4B64F214EF26F6F3615CA5AD6F2BA /* NSImage+Compatibility.h */,
+				81A57602A313881C335A0794FD04A7AC /* NSImage+Compatibility.m */,
+				68E78F59DDAB448491B4F734AC77495C /* SDAnimatedImage.h */,
+				8BE94B262A772DAE653A665B7CD9107B /* SDAnimatedImage.m */,
+				4CA11F09DEA1DC76AE937EF6F23904AD /* SDAnimatedImageRep.h */,
+				2643EA13C21A336C1B4E8CF30834ADAE /* SDAnimatedImageRep.m */,
+				C57B518577D684D8549A86981C25438C /* SDAnimatedImageView.h */,
+				0D7448E1DCFAAADCB39E609F4A6E2971 /* SDAnimatedImageView.m */,
+				EDCF6F309F40C661E8A03E978567BD9D /* SDAnimatedImageView+WebCache.h */,
+				120ECDC84F8FFCE29C85E31F5DEF1F4B /* SDAnimatedImageView+WebCache.m */,
+				CAAE7C97B5B5CF120D3D7232AA6FFDDC /* SDDiskCache.h */,
+				B739458937D5D694897D68BB64E83288 /* SDDiskCache.m */,
+				28ACBB6619EAD2D83FA8D615CDFB4FCA /* SDImageAPNGCoder.h */,
+				ED0FB37DC721A3E9DE1DC9C58BF6AD8B /* SDImageAPNGCoder.m */,
+				4BC37E97689499592AD3714B41810C56 /* SDImageCache.h */,
+				CB6B38615A3DB9B02123436E6FFDDCC4 /* SDImageCache.m */,
+				CC285E8ECEFD80C7F1C862167CD0061E /* SDImageCacheConfig.h */,
+				831066CE15410863313A4EFD1246AD82 /* SDImageCacheConfig.m */,
+				9B2F5BC8469ED69E548C7051FA31A815 /* SDImageCacheDefine.h */,
+				25D4FCF223003B3E4CF02F918694B22F /* SDImageCacheDefine.m */,
+				1A06990F9BF90C59C3A8F732B9BC61A1 /* SDImageCachesManager.h */,
+				5348F20CF9783CEE44BF25538651581B /* SDImageCachesManager.m */,
+				92C3386B8473EE0F91A5C7862E3DEAF8 /* SDImageCoder.h */,
+				47C327AA3AEF67F672B2AFAC891C0D90 /* SDImageCoder.m */,
+				3DF21B074432AF179609FD231CB131EE /* SDImageCoderHelper.h */,
+				F9FDBDF7E7EA312B7B94DA69FCD47561 /* SDImageCoderHelper.m */,
+				1893F6137C263325E8FFE7209A152136 /* SDImageCodersManager.h */,
+				3C0A0E7539DD544E2A50C664D8FE23C2 /* SDImageCodersManager.m */,
+				8A172CFEEC59514C62865122ACBD5D45 /* SDImageFrame.h */,
+				5260B1E46F69E02F24D7A81CCC95C1C7 /* SDImageFrame.m */,
+				C6104400D25F7B28C7C5731D28814245 /* SDImageGIFCoder.h */,
+				D6C32CCD1371AB87AAFC12781ACAAAF1 /* SDImageGIFCoder.m */,
+				C44EF0F17C75E557A61FA9F89ED8BE83 /* SDImageIOCoder.h */,
+				F57DDC1D4A846B870B969A1A549C1E23 /* SDImageIOCoder.m */,
+				B8A2774AE23EF5A3ED5EF1838485E0EC /* SDImageLoader.h */,
+				C94D92661DF1376B4FFF63FE21AD0E13 /* SDImageLoader.m */,
+				79F2C0367D8A80FD846F2D79A674EB83 /* SDImageLoadersManager.h */,
+				5AFE85BFECDD6B9D85D67803017EC5BB /* SDImageLoadersManager.m */,
+				1E935132326601BF1599C0F814EC6675 /* SDImageTransformer.h */,
+				8BB6428C6EE0717C1C34AFB637F33CF7 /* SDImageTransformer.m */,
+				9EFCEBCC8648D07CB6FBD4CB58D45603 /* SDMemoryCache.h */,
+				F645625BA5D3DE1EAA87D55A7906C983 /* SDMemoryCache.m */,
+				2BDD28DE4B5A3CDD8490B711D49329B7 /* SDWebImage.h */,
+				8B0473971F150B2404D33FEC501AAE6C /* SDWebImageCacheKeyFilter.h */,
+				17E53C33268306BEA1C25DB7F38D13C6 /* SDWebImageCacheKeyFilter.m */,
+				2D780E5FF1A755384EC433AE8E7F4AF3 /* SDWebImageCacheSerializer.h */,
+				D5896F84C316CA501D4019AEF2FD684E /* SDWebImageCacheSerializer.m */,
+				D86E222265E6B6844345F809BECCE92A /* SDWebImageCompat.h */,
+				398DB80F0AB09436E27A6BE8318AA02B /* SDWebImageCompat.m */,
+				0ED08441A76441E722AC812609F8925B /* SDWebImageDefine.h */,
+				344C52E65963151882C2118B6D33102D /* SDWebImageDefine.m */,
+				314338985A617C2721490E9EB28870B7 /* SDWebImageDownloader.h */,
+				5EEA5346EFD3FAB9BBCFFD71968D87A8 /* SDWebImageDownloader.m */,
+				2C8284567840BDB171FE4BD18227137D /* SDWebImageDownloaderConfig.h */,
+				0BDE328ED1A8DE17C2D7C6DDDE549E33 /* SDWebImageDownloaderConfig.m */,
+				A3265BFE5BA441A33AAE2BEE9A038B82 /* SDWebImageDownloaderOperation.h */,
+				11E320674C481A3BD08E6840AB537D92 /* SDWebImageDownloaderOperation.m */,
+				3BE29F2D7265FF738E35EB2715ABF792 /* SDWebImageDownloaderRequestModifier.h */,
+				3C3D8252BFC00F8AB140C3AFEDF4E753 /* SDWebImageDownloaderRequestModifier.m */,
+				379C84D9A8F444D6C065578BE711E969 /* SDWebImageError.h */,
+				C9FDE06B682CDDEC68B266B43B6B5EAA /* SDWebImageError.m */,
+				BE06AADAB925E91A9F8B5B030862F7A5 /* SDWebImageIndicator.h */,
+				12B241A0B11203F2F79589BA477ED4DE /* SDWebImageIndicator.m */,
+				9B3DEA4142F14DD865EB10B0DEC6E309 /* SDWebImageManager.h */,
+				79416D684AE09E145DAC9B276F8CE2B5 /* SDWebImageManager.m */,
+				74F56758F04C5FDA04AFE770857EDB96 /* SDWebImageOperation.h */,
+				771D815F46C2B23467B2D4FBD77D3A68 /* SDWebImagePrefetcher.h */,
+				E6DB719BE1EF9065F3DEA4DB6BB1C1A5 /* SDWebImagePrefetcher.m */,
+				5500884A618DB976441C4792ED977CC3 /* SDWebImageTransition.h */,
+				2D420BBD709B8AB304CB25F73A7480A8 /* SDWebImageTransition.m */,
+				C9DDED56BBF21C09BCDF11FCBCE4EF3B /* UIButton+WebCache.h */,
+				21669F27DE3FEB1D8082E625A0ED686D /* UIButton+WebCache.m */,
+				8A7C0C644855A98C5DA8D72F8A036482 /* UIImage+ForceDecode.h */,
+				C35AACE588C6EE672358A10ED41DED9D /* UIImage+ForceDecode.m */,
+				071791CA5B1948946A8E7AD94EA92198 /* UIImage+GIF.h */,
+				D64DCE5CE50CC63F5C997D00A0AA07DB /* UIImage+GIF.m */,
+				1C7A2591D7B260E5BF9A84976DB5F6BD /* UIImage+Metadata.h */,
+				A7001B7E65B741FFAF1A73F4D03133D8 /* UIImage+Metadata.m */,
+				FE017A70264BFCC4674915BF483C1993 /* UIImage+MultiFormat.h */,
+				4113868B35FD534A0392484A8C4BDB03 /* UIImage+MultiFormat.m */,
+				E2E0CB6CD2D37F075BCFA28B6C6859F8 /* UIImage+Transform.h */,
+				FEF6226B920BDAC07318BC38F0F552D7 /* UIImage+Transform.m */,
+				023FBAAF773FC113824352D0171F0A1C /* UIImageView+HighlightedWebCache.h */,
+				ADE4690003AD1D63BBBED1F4FEDA954A /* UIImageView+HighlightedWebCache.m */,
+				82D7AA8C7E3599F2B40AD19C832EB019 /* UIImageView+WebCache.h */,
+				5E62F1A2A185F64A5595D411199AE25E /* UIImageView+WebCache.m */,
+				0E4969A8C1BC8603CCF7D9118CC2C092 /* UIView+WebCache.h */,
+				0ED8DA2C210AEE66F8556431112BE726 /* UIView+WebCache.m */,
+				C2AA8335956D5811EDE9C97F3824E006 /* UIView+WebCacheOperation.h */,
+				84858C6D287D202211A3A58F9015FC17 /* UIView+WebCacheOperation.m */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		DB52056D79124C5B1A87C0EB23DE5B31 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				7676F042BCE9C7D465CE13B3EBA6E50B /* Foundation.framework */,
+				BB16FBB0E7F07D87ABA06523F282EDEC /* ImageIO.framework */,
+				B63590E16145F63544C520C0F6F53EEE /* UIKit.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		F1997356235CE9CA38A9DECB85EFA641 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9B6B6A1E41F1C3B90070AF645950D3FD /* SDWebImage.framework */,
+				DB52056D79124C5B1A87C0EB23DE5B31 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F8EEC5A37A85A998FB9BDC781875EE0F /* CNLiveCycleScrollView */ = {
+			isa = PBXGroup;
+			children = (
+				B6348D483820FB0855EE08A6A54598C7 /* CNLiveCycleScrollView.h */,
+				2DE3801F9969FFB57F2B26A46876AB94 /* CNLiveCycleScrollView.m */,
+				26FC5812E7B5AC16E0FAA725CFD73E25 /* CNLiveCycleScrollViewCell.h */,
+				6AE198536664CC3B00AE4C279F003D0E /* CNLiveCycleScrollViewCell.m */,
+				59A6A23B551C7268B7454CB4FE26D396 /* CNLiveCycleScrollViewFlowLayout.h */,
+				3D3194F00E7FD2CA417FFA6E47253428 /* CNLiveCycleScrollViewFlowLayout.m */,
+				79E4979DFF059599FB01116CABBF3875 /* Pod */,
+				8315B165715F414F5C1D357C6ABF430A /* Support Files */,
+			);
+			name = CNLiveCycleScrollView;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		1C5F7542A1579B6924B4765B752BA617 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6CB4FB11663FBCCC02969C9C9830BB2 /* NSButton+WebCache.h in Headers */,
+				7531A5ED56FB3FFE25FF8D52BCC517B0 /* NSData+ImageContentType.h in Headers */,
+				4F4B7917315A7214762A95A0DE8567EB /* NSImage+Compatibility.h in Headers */,
+				78FFB5CF8BA065D8C4F14BDDF98CC952 /* SDAnimatedImage.h in Headers */,
+				5A606A0C12FCF417FE83309EDE4A0BAF /* SDAnimatedImageRep.h in Headers */,
+				29F1BEE78EDD1B8060339601F266FB15 /* SDAnimatedImageView+WebCache.h in Headers */,
+				244CFBA19128D924B0BD8FC3336836AA /* SDAnimatedImageView.h in Headers */,
+				8F91032E226C3CE60FF6FC3806B71004 /* SDDiskCache.h in Headers */,
+				A4C65FD650FAE30F58D9A75C4B2BCADD /* SDImageAPNGCoder.h in Headers */,
+				D85F52546C6098BACACE3CB16E4395A1 /* SDImageCache.h in Headers */,
+				706BFCC221EB5B10342F2B750B5610C8 /* SDImageCacheConfig.h in Headers */,
+				42F360FCB142210491BE494EBA7FD277 /* SDImageCacheDefine.h in Headers */,
+				E3B5B37353FDB2D0AD46530FBADCDBB4 /* SDImageCachesManager.h in Headers */,
+				D815113534577FFA26D8C7EEE89B1A14 /* SDImageCoder.h in Headers */,
+				F633DFCD231DC684F473F776EA3F02B5 /* SDImageCoderHelper.h in Headers */,
+				48ADEFBEF331A6E99C5791639B10E457 /* SDImageCodersManager.h in Headers */,
+				AFD94F9C97E28A693EE5372FE86C16A3 /* SDImageFrame.h in Headers */,
+				1FE43BEEE2B0C854777C87B72DC05834 /* SDImageGIFCoder.h in Headers */,
+				B7E748B62564BE151C40CABB1BFA4706 /* SDImageIOCoder.h in Headers */,
+				0FC244C0CDD073B02BA3B7C26D42FEBA /* SDImageLoader.h in Headers */,
+				E4469E3F8C6DAFA86AEE40F5A7DDA057 /* SDImageLoadersManager.h in Headers */,
+				8873A5D63D2FFB5003FBF65F196075B3 /* SDImageTransformer.h in Headers */,
+				01356E21CF66CEFE1DDE202BC8B6B6E9 /* SDMemoryCache.h in Headers */,
+				4538E284C1F66D0CAE3AAF8F91D3AF96 /* SDWebImage.h in Headers */,
+				0B6C223CA74551BB5F0E9182D1043579 /* SDWebImageCacheKeyFilter.h in Headers */,
+				3C940D6482BE0036AB76679103726F71 /* SDWebImageCacheSerializer.h in Headers */,
+				4E2BF91ADA3D6CB8098796C8CB765585 /* SDWebImageCompat.h in Headers */,
+				7D0F4BDA8547173318AE3249166BFB94 /* SDWebImageDefine.h in Headers */,
+				F0E821377D92196438C414B73C2AB1C3 /* SDWebImageDownloader.h in Headers */,
+				8EFA8C319C0948D84B4548E86C2BD005 /* SDWebImageDownloaderConfig.h in Headers */,
+				51AB0EF96E89945F750B61B227DA1B03 /* SDWebImageDownloaderOperation.h in Headers */,
+				5E3D2CC20F57B00F10B5BFA75A133171 /* SDWebImageDownloaderRequestModifier.h in Headers */,
+				C60AFE771956AA3D18FE7AEBA54D81D0 /* SDWebImageError.h in Headers */,
+				9263990EFA2D4A3470CF425487F4FEBE /* SDWebImageIndicator.h in Headers */,
+				25844C3E183AE246A7752AB6BBD7DE3E /* SDWebImageManager.h in Headers */,
+				B342FEAC11F0C904D5AA5F0E5F403109 /* SDWebImageOperation.h in Headers */,
+				73A8B84EF87F5E6E782D2EB160DF0CD9 /* SDWebImagePrefetcher.h in Headers */,
+				FED95D0071FF562763B91AD151BBA066 /* SDWebImageTransition.h in Headers */,
+				51484D13A1C4C5D5150A654ECC2445AB /* UIButton+WebCache.h in Headers */,
+				FE6CD3E51269901BD8B084A8A150B50A /* UIImage+ForceDecode.h in Headers */,
+				7149F68B3DAE1F4A0113F871AE7D5701 /* UIImage+GIF.h in Headers */,
+				9A0E4FE501B52739742BF5D0A23727D0 /* UIImage+Metadata.h in Headers */,
+				2610D07B88A2E415EDA95F8EC7078814 /* UIImage+MultiFormat.h in Headers */,
+				F807657F3F7CD45142AE03C457A4E27D /* UIImage+Transform.h in Headers */,
+				766D7BB5AC7D8A33975BCF6646729E45 /* UIImageView+HighlightedWebCache.h in Headers */,
+				F56453D32170AAFFD3C5E4932034DAE6 /* UIImageView+WebCache.h in Headers */,
+				29350D42D59927308956E83D0B1B2D7C /* UIView+WebCache.h in Headers */,
+				5887C265C503402C117879A33BDC1233 /* UIView+WebCacheOperation.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3706D30E3D9508C8EA102AF6F2A0B0E5 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3DB3B0C5C8497727C8719724BDA06832 /* CNLiveCycleScrollView-umbrella.h in Headers */,
+				45BCA7AB111EBC6250470F28CD14F37F /* CNLiveCycleScrollView.h in Headers */,
+				77F025E1AD507660465CA2D856CBD144 /* CNLiveCycleScrollViewCell.h in Headers */,
+				53B10F4578B35093679F10728319EEDF /* CNLiveCycleScrollViewFlowLayout.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45DA442EA2BCA01E16DDDC3441872CB3 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD49266BC8508E90BBB72663B8121EB4 /* Pods-CNLiveCycleScrollView_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8AC40ADC6D6619F24125FB326E58A0DF /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69659DB585E97CAF95137AC015B5BC61 /* Pods-CNLiveCycleScrollView_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		A80227B6948EB310BDF5AACC638AB9B2 /* SDWebImage */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC0F19869BA28AE08B9E3FCF0D15DBA8 /* Build configuration list for PBXNativeTarget "SDWebImage" */;
+			buildPhases = (
+				1C5F7542A1579B6924B4765B752BA617 /* Headers */,
+				E8AFF957423F2F0095F7F41B9BC91241 /* Sources */,
+				D84FDFAE877ED9E87731CA6F43F67036 /* Frameworks */,
+				CD3ABF09FB9EEC8DE6BDAAB08E80B5AC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SDWebImage;
+			productName = SDWebImage;
+			productReference = 9E8FBD1154DD79DFE9A6463F6B631113 /* SDWebImage.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		AB68A77528ABCD2AB5142BAE10AC5DC5 /* Pods-CNLiveCycleScrollView_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C584AD89E6293B57E94E954E18773635 /* Build configuration list for PBXNativeTarget "Pods-CNLiveCycleScrollView_Example" */;
+			buildPhases = (
+				45DA442EA2BCA01E16DDDC3441872CB3 /* Headers */,
+				EBBB26409312BDC852B3F06DD759099A /* Sources */,
+				6491831AF04D39287937FD4477F2F17F /* Frameworks */,
+				51F296169E1BD0A06B34EF84A67DB126 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				703820D8E88472E9106C491710440C41 /* PBXTargetDependency */,
+				01DB9BB4AF35D4F6DA2D92E4A74BD195 /* PBXTargetDependency */,
+			);
+			name = "Pods-CNLiveCycleScrollView_Example";
+			productName = "Pods-CNLiveCycleScrollView_Example";
+			productReference = 0DD7ECF938CCB0C8A46BF9D192DD98AD /* Pods_CNLiveCycleScrollView_Example.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		CB58AA7B63F0CAF202326B51D8C70FF0 /* CNLiveCycleScrollView */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FB60252771929063787F57E7ECAAC77F /* Build configuration list for PBXNativeTarget "CNLiveCycleScrollView" */;
+			buildPhases = (
+				3706D30E3D9508C8EA102AF6F2A0B0E5 /* Headers */,
+				56A95B4553177E3DB6C8DDEAA6E096FE /* Sources */,
+				C99B299430C70D5EC5A98E47662F6CC5 /* Frameworks */,
+				AB5033F757D8BCEBF16A93258D0B8B03 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FEB449E786AED51C9AFF8E8D9D757FF1 /* PBXTargetDependency */,
+			);
+			name = CNLiveCycleScrollView;
+			productName = CNLiveCycleScrollView;
+			productReference = 2367D0A51354F89F27A71C0969F45E0F /* CNLiveCycleScrollView.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		E8FAF1254D45E0DDB12840F2B536E287 /* Pods-CNLiveCycleScrollView_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 49B69F914653CF0D16630FCE285FD93B /* Build configuration list for PBXNativeTarget "Pods-CNLiveCycleScrollView_Tests" */;
+			buildPhases = (
+				8AC40ADC6D6619F24125FB326E58A0DF /* Headers */,
+				82EDB9F4012CA395A1E7CF61D3B7D2C5 /* Sources */,
+				98D99A2266861520978DCA9A398A83DB /* Frameworks */,
+				190CBA3C16A4ACF6392911D03E7E10B5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				47D5F0358DDF591B6DF32174D082C1F5 /* PBXTargetDependency */,
+				865C74873ECBC5F41E1DC8CB5F3196AB /* PBXTargetDependency */,
+			);
+			name = "Pods-CNLiveCycleScrollView_Tests";
+			productName = "Pods-CNLiveCycleScrollView_Tests";
+			productReference = 29E56C1A502731636E08DC8554AB5F6B /* Pods_CNLiveCycleScrollView_Tests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D41D8CD98F00B204E9800998ECF8427E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0930;
+				LastUpgradeCheck = 0930;
+			};
+			buildConfigurationList = 2D8E8EC45A3A1A1D94AE762CB5028504 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 7DB346D0F39D3F0E887471402A8071AB;
+			productRefGroup = 8656BA77CAA74501AA9292DE45D4EFF8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CB58AA7B63F0CAF202326B51D8C70FF0 /* CNLiveCycleScrollView */,
+				AB68A77528ABCD2AB5142BAE10AC5DC5 /* Pods-CNLiveCycleScrollView_Example */,
+				E8FAF1254D45E0DDB12840F2B536E287 /* Pods-CNLiveCycleScrollView_Tests */,
+				A80227B6948EB310BDF5AACC638AB9B2 /* SDWebImage */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		190CBA3C16A4ACF6392911D03E7E10B5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51F296169E1BD0A06B34EF84A67DB126 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB5033F757D8BCEBF16A93258D0B8B03 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD3ABF09FB9EEC8DE6BDAAB08E80B5AC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		56A95B4553177E3DB6C8DDEAA6E096FE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF9FF87085216F8D5B762F01F8D2C757 /* CNLiveCycleScrollView-dummy.m in Sources */,
+				E1122E1EC1F4C420FC97892965739693 /* CNLiveCycleScrollView.m in Sources */,
+				A404D3FD7C9DC920FCE53F15FE0411DD /* CNLiveCycleScrollViewCell.m in Sources */,
+				77FCCF011F8F76F355E437A77307796D /* CNLiveCycleScrollViewFlowLayout.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		82EDB9F4012CA395A1E7CF61D3B7D2C5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA4963E96B254D65ECABC97E733A101E /* Pods-CNLiveCycleScrollView_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E8AFF957423F2F0095F7F41B9BC91241 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FDD9A01F3D4B2F724E384CF257E1576A /* NSButton+WebCache.m in Sources */,
+				FBF58AD5D108C038B8FF72C77AB8B7C6 /* NSData+ImageContentType.m in Sources */,
+				874010AE45B61EF0D3FBD75F1F143FC0 /* NSImage+Compatibility.m in Sources */,
+				2BCDA46C830FEB0E9DA6513868FEFDD5 /* SDAnimatedImage.m in Sources */,
+				1A3D968DDC2BB94F141E3586603FD5D4 /* SDAnimatedImageRep.m in Sources */,
+				DBE42A9797AD877FEF07F035B24DE421 /* SDAnimatedImageView+WebCache.m in Sources */,
+				B7E6D14A5433BF28877E97575E3EA746 /* SDAnimatedImageView.m in Sources */,
+				61E722FF4842839DEA920CD9C729400B /* SDDiskCache.m in Sources */,
+				B41CB72D6293ACDD875D65CB5145BC61 /* SDImageAPNGCoder.m in Sources */,
+				D52BC89092561C85280F48AF24B499F3 /* SDImageCache.m in Sources */,
+				51CA771BB246FB1B7E35074FEF8A0B9A /* SDImageCacheConfig.m in Sources */,
+				8021F715F9888880D9A61EDC1DD384A6 /* SDImageCacheDefine.m in Sources */,
+				9DAFC1ACE0F02D822607BE22FD3DA4AD /* SDImageCachesManager.m in Sources */,
+				7D4BFA5FA918DC2495650C1BA922BA53 /* SDImageCoder.m in Sources */,
+				418EE98C8261DF4D28A907925AA9E8BE /* SDImageCoderHelper.m in Sources */,
+				BA10AD9138A91E53DF1A6A68B39A58EA /* SDImageCodersManager.m in Sources */,
+				0B563E05BA511D46BF0E6A9B8BC09B2A /* SDImageFrame.m in Sources */,
+				2B70F40731977A2FE9DCA38978F30F3A /* SDImageGIFCoder.m in Sources */,
+				5DC2C331BA7F60EDC75302BFC15576D9 /* SDImageIOCoder.m in Sources */,
+				43773EFE76354129512905DD4C893BB6 /* SDImageLoader.m in Sources */,
+				F246F3855F9C09A1C8D913C71A5F2ABF /* SDImageLoadersManager.m in Sources */,
+				3BDD44957A93B368498CB37AE77F4BA7 /* SDImageTransformer.m in Sources */,
+				706151BDFB7F85328E55DB568FB41B64 /* SDMemoryCache.m in Sources */,
+				B487B4C8D672BB8A293A60A14C235F6E /* SDWebImage-dummy.m in Sources */,
+				2AED5ADA4858ECC1CEFC4C532DE500E7 /* SDWebImageCacheKeyFilter.m in Sources */,
+				5842791148D03643F66928DE98AC6529 /* SDWebImageCacheSerializer.m in Sources */,
+				AB1DDE731363E2B89B24CD69694F7562 /* SDWebImageCompat.m in Sources */,
+				A95DF0084B30DC1D800748B31DCB62C5 /* SDWebImageDefine.m in Sources */,
+				F91F5D37C377C73307A977E6AA22D2B6 /* SDWebImageDownloader.m in Sources */,
+				FA6226AAD2F19F387A8B114EB20870DE /* SDWebImageDownloaderConfig.m in Sources */,
+				C82A27FCB320EFADFABF6280FFAB8E4E /* SDWebImageDownloaderOperation.m in Sources */,
+				5875732D1BD00931B7C846EE648E01EC /* SDWebImageDownloaderRequestModifier.m in Sources */,
+				EACCF600C56240EA43EF816AF616F1FC /* SDWebImageError.m in Sources */,
+				8F83C3C2BF482EAAA1D2202670C3C0EE /* SDWebImageIndicator.m in Sources */,
+				3F635DB3BB92D0EAAAABBC93CE52C4F9 /* SDWebImageManager.m in Sources */,
+				325F171E9F692EF8F2A26761F436CBF9 /* SDWebImagePrefetcher.m in Sources */,
+				71A49BFD8D872D15D9819A4F1C61888C /* SDWebImageTransition.m in Sources */,
+				EFCEC6DAD364F8A89F5BDE11CA8C3A8A /* UIButton+WebCache.m in Sources */,
+				5EDD4F345405225314B72A3E384579AA /* UIImage+ForceDecode.m in Sources */,
+				EB3B5C75634ABCEC7822A1B963CDD813 /* UIImage+GIF.m in Sources */,
+				3BA2246E64BDDC1D4604D0E3A3FE6FCC /* UIImage+Metadata.m in Sources */,
+				B8709BB59E8189D9BA070015D320E66C /* UIImage+MultiFormat.m in Sources */,
+				4F0EEB17C4AC3B811A7DD640F75B50AE /* UIImage+Transform.m in Sources */,
+				0BB29E3FFC5A970607BE930816D9B01E /* UIImageView+HighlightedWebCache.m in Sources */,
+				64A299785A8C0DBFED3CA0FB2AF81F08 /* UIImageView+WebCache.m in Sources */,
+				16F2D0369893F43A6CAF87AFCBCF28B1 /* UIView+WebCache.m in Sources */,
+				D59D82CC4A490F5E86BC2C8000570596 /* UIView+WebCacheOperation.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EBBB26409312BDC852B3F06DD759099A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ACE4FA4A16C55986AAF05828123E69D6 /* Pods-CNLiveCycleScrollView_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		01DB9BB4AF35D4F6DA2D92E4A74BD195 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SDWebImage;
+			target = A80227B6948EB310BDF5AACC638AB9B2 /* SDWebImage */;
+			targetProxy = 1865CE000B6E8B3E629A37CD8BC9AA2D /* PBXContainerItemProxy */;
+		};
+		47D5F0358DDF591B6DF32174D082C1F5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-CNLiveCycleScrollView_Example";
+			target = AB68A77528ABCD2AB5142BAE10AC5DC5 /* Pods-CNLiveCycleScrollView_Example */;
+			targetProxy = A45C362ACE9455889695F262C6C2E9B9 /* PBXContainerItemProxy */;
+		};
+		703820D8E88472E9106C491710440C41 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CNLiveCycleScrollView;
+			target = CB58AA7B63F0CAF202326B51D8C70FF0 /* CNLiveCycleScrollView */;
+			targetProxy = F666CECE9987C66F2969508E5017BECD /* PBXContainerItemProxy */;
+		};
+		865C74873ECBC5F41E1DC8CB5F3196AB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SDWebImage;
+			target = A80227B6948EB310BDF5AACC638AB9B2 /* SDWebImage */;
+			targetProxy = CD7E2C52E279B6BCFD2BBAA1327B8C9A /* PBXContainerItemProxy */;
+		};
+		FEB449E786AED51C9AFF8E8D9D757FF1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SDWebImage;
+			target = A80227B6948EB310BDF5AACC638AB9B2 /* SDWebImage */;
+			targetProxy = 83487DF9329376D86D8C7316884BACE0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0976552F93830CC71B3986E079EAD102 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 201DDF620EB12684371BBA56090041EA /* Pods-CNLiveCycleScrollView_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-CNLiveCycleScrollView_Tests/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-CNLiveCycleScrollView_Tests/Pods-CNLiveCycleScrollView_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		1AB5BEF1C10427837FB826539C272518 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 485CCE6D55B7F66AE839692E17752D73 /* Pods-CNLiveCycleScrollView_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-CNLiveCycleScrollView_Example/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-CNLiveCycleScrollView_Example/Pods-CNLiveCycleScrollView_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		45E332C0C9F3B0714D5FDE3B4BFBBECA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 55B162073D8C0B4EC2E47255ED833167 /* Pods-CNLiveCycleScrollView_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-CNLiveCycleScrollView_Example/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-CNLiveCycleScrollView_Example/Pods-CNLiveCycleScrollView_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		5DE19CECB206ACCCACF04D62F93FFDA6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 4.2;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		858D01EEFE984249A9581D18DBEA53F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 4.2;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		898F3593DF3B883BF2FAA93220C38427 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B057B7ADBE6A9F52AE484FC04B5E0EE6 /* SDWebImage.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SDWebImage/SDWebImage-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SDWebImage/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SDWebImage/SDWebImage.modulemap";
+				PRODUCT_MODULE_NAME = SDWebImage;
+				PRODUCT_NAME = SDWebImage;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		CF45E91ECFC4B9A7DC81A4568B1C3F4F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7F59913ADC692D0C2738526395E91E1C /* CNLiveCycleScrollView.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/CNLiveCycleScrollView/CNLiveCycleScrollView-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/CNLiveCycleScrollView/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.3;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/CNLiveCycleScrollView/CNLiveCycleScrollView.modulemap";
+				PRODUCT_MODULE_NAME = CNLiveCycleScrollView;
+				PRODUCT_NAME = CNLiveCycleScrollView;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		F82517E92CBA1442BAAEC10E4BB8EF3C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A64B0538D46FA5663698541639DFC1D2 /* Pods-CNLiveCycleScrollView_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-CNLiveCycleScrollView_Tests/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-CNLiveCycleScrollView_Tests/Pods-CNLiveCycleScrollView_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		FD5E8CAFDCD3EF3E8E6E7FB3312692AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7F59913ADC692D0C2738526395E91E1C /* CNLiveCycleScrollView.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/CNLiveCycleScrollView/CNLiveCycleScrollView-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/CNLiveCycleScrollView/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.3;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/CNLiveCycleScrollView/CNLiveCycleScrollView.modulemap";
+				PRODUCT_MODULE_NAME = CNLiveCycleScrollView;
+				PRODUCT_NAME = CNLiveCycleScrollView;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		FEC7ECE73C05B7F6E165EB15A725DB2E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B057B7ADBE6A9F52AE484FC04B5E0EE6 /* SDWebImage.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SDWebImage/SDWebImage-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SDWebImage/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SDWebImage/SDWebImage.modulemap";
+				PRODUCT_MODULE_NAME = SDWebImage;
+				PRODUCT_NAME = SDWebImage;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2D8E8EC45A3A1A1D94AE762CB5028504 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				858D01EEFE984249A9581D18DBEA53F1 /* Debug */,
+				5DE19CECB206ACCCACF04D62F93FFDA6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		49B69F914653CF0D16630FCE285FD93B /* Build configuration list for PBXNativeTarget "Pods-CNLiveCycleScrollView_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F82517E92CBA1442BAAEC10E4BB8EF3C /* Debug */,
+				0976552F93830CC71B3986E079EAD102 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C584AD89E6293B57E94E954E18773635 /* Build configuration list for PBXNativeTarget "Pods-CNLiveCycleScrollView_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45E332C0C9F3B0714D5FDE3B4BFBBECA /* Debug */,
+				1AB5BEF1C10427837FB826539C272518 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC0F19869BA28AE08B9E3FCF0D15DBA8 /* Build configuration list for PBXNativeTarget "SDWebImage" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FEC7ECE73C05B7F6E165EB15A725DB2E /* Debug */,
+				898F3593DF3B883BF2FAA93220C38427 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FB60252771929063787F57E7ECAAC77F /* Build configuration list for PBXNativeTarget "CNLiveCycleScrollView" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD5E8CAFDCD3EF3E8E6E7FB3312692AC /* Debug */,
+				CF45E91ECFC4B9A7DC81A4568B1C3F4F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+}

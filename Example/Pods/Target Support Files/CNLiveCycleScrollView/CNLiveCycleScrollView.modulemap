@@ -1,0 +1,6 @@
+framework module CNLiveCycleScrollView {
+  umbrella header "CNLiveCycleScrollView-umbrella.h"
+
+  export *
+  module * { export * }
+}
